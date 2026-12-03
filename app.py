@@ -1,5 +1,7 @@
-print("Welcome to Backend Exam v2.0")
+def validate_age(age: int) -> bool:
+    """Validate user age against allowed bounds."""
 
+    if age < 0 or age > 120:
+        raise ValueError("Age must be between 0 and 120.")
 
-def validate_age(age):
-    return True
+    return 18 <= age <= 120
