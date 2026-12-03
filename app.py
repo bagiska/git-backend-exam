@@ -1,1 +1,1 @@
-print("Backend Exam v1.0")
+print("Welcome to Backend Exam")
